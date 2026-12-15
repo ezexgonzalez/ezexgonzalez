@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal-hero.svg" width="100%" alt="Ezequiel Gonzalez · Full Stack y Creative Development. Arte ASCII monocromático con animación sutil." />
+  <img src="./assets/terminal-hero.svg" width="100%" alt="Ezequiel Gonzalez · Full Stack / Creative Development" />
 </p>
 
 <p align="center">
@@ -9,39 +9,53 @@
   <a href="mailto:ezexgonzalez@outlook.com">Email</a>
 </p>
 
-### `01 / SOBRE MÍ`
+### `01 / PERFIL`
 
-Soy **Ezequiel**, desarrollador Full Stack orientado a JavaScript, con especial interés en el encuentro entre **código, diseño y experiencia de usuario**.
+Soy **Ezequiel Gonzalez**, desarrollador Full Stack de Argentina. Trabajo en la intersección entre ingeniería de software, diseño digital e inteligencia artificial.
 
-Me gusta pensar una idea, cuestionarla, diseñar cómo debería sentirse y después construirla. Trabajo con aplicaciones web, interfaces y proyectos creativos; siempre intentando que cada decisión tenga un porqué.
+Me interesa construir productos de principio a fin: entender el problema, definir la experiencia, diseñar la interfaz, desarrollar la solución y validar su funcionamiento.
 
-No me interesa sumar tecnología por sumarla. Me interesa hacer cosas que **funcionen bien, se entiendan y tengan identidad propia**.
+Actualmente desarrollo **[Eze Web Studio](https://ezewebstudio.com.ar/)**, mi estudio independiente de diseño y desarrollo web personalizado para negocios. En paralelo, construyo productos propios y exploro nuevas formas de desarrollar software con agentes de IA.
 
-### `02 / EN CONSTRUCCIÓN`
+### `02 / SELECTED WORK`
 
-**[Portfolio 2027](https://github.com/ezexgonzalez/portfolio-2025/tree/feature/portfolio-2027-foundation)** `— personal / en desarrollo`  
-Una nueva versión de mi portfolio, donde exploro tipografía, ASCII, movimiento y dirección visual con React.
+**[Eze Web Studio](https://github.com/ezexgonzalez/eze-web-studio-V2)** · Estudio independiente  
+Diseño y desarrollo del sitio oficial del estudio. Una experiencia editorial e interactiva construida con React, prerenderizado, SEO técnico y pruebas de regresión.  
+`React · JavaScript · CSS · Vite · Cloudflare Pages`  
+[Visitar sitio ↗](https://ezewebstudio.com.ar/)
 
-**[Eze Web Studio](https://github.com/ezexgonzalez/eze-web-studio-V2)** `— estudio independiente`  
-Mi proyecto de desarrollo web para negocios. Landing pages claras, diseño cuidado y foco en facilitar consultas reales. [Ver sitio ↗](https://ezewebstudio.com.ar/)
+**[Portfolio 2027](https://github.com/ezexgonzalez/portfolio-2025)** · Diseño y desarrollo creativo  
+Portfolio personal con dirección visual monocromática, tipografía editorial, arte ASCII y movimiento. Una exploración del equilibrio entre identidad visual, interacción y rendimiento.  
+`React · Tailwind CSS · Vite · Figma`  
+[Visitar portfolio ↗](https://ezegonzalez.dev/)
 
-**[MERN Task Manager](https://github.com/ezexgonzalez/mern-task-manager)** `— full stack`  
-Aplicación de gestión de tareas con React, Node.js, Express y MongoDB. Autenticación JWT, CRUD, búsqueda, filtros y una interfaz responsive.
+**[MERN Task Manager](https://github.com/ezexgonzalez/mern-task-manager)** · Aplicación Full Stack  
+Gestor de tareas con autenticación JWT, API REST, persistencia de datos, filtros y estados de interfaz.  
+`React · Node.js · Express · MongoDB · Zustand`
 
-### `03 / MI TOOLKIT`
+### `03 / TECHNICAL TOOLKIT`
 
-```text
-frontend  /  JavaScript · React · HTML · CSS · Tailwind
-backend   /  Node.js · Express · MongoDB · APIs REST · JWT
-creative  /  Figma · Framer Motion · Phaser
-workflow  /  Git · GitHub · Vite
-```
+| Área | Tecnologías |
+| :--- | :--- |
+| Lenguajes | JavaScript · TypeScript · HTML · CSS |
+| Frontend | React · Tailwind CSS · Zustand · Framer Motion |
+| Backend | Node.js · Express · MongoDB · REST APIs · JWT |
+| Diseño e interacción | Figma · Motion · Phaser |
+| Ingeniería y despliegue | Git · GitHub · Vite · ESLint · Cloudflare Pages · Vercel |
 
-### `04 / QUÉ SIGUE`
+### `04 / INTELIGENCIA ARTIFICIAL`
 
-Sigo profundizando en desarrollo frontend y full stack, construyendo productos propios y explorando nuevas formas de unir ingeniería y creatividad.
+Estoy profundizando en el desarrollo de software asistido por IA, especialmente en la integración de agentes especializados dentro de flujos de trabajo reales.
 
-**Abierto a oportunidades Frontend / Full Stack Junior y colaboraciones.** Si tenés una idea, un proyecto o simplemente querés conversar sobre tecnología, podemos conectar.
+Exploro la planificación, la implementación, la revisión de código y las auditorías técnicas mediante IA, con documentación, control de versiones, pruebas y supervisión humana.
+
+Mi objetivo no es simplemente generar código más rápido, sino construir mejores sistemas y desarrollar criterio para evaluar sus resultados.
+
+### `05 / CONECTEMOS`
+
+Abierto a oportunidades **Frontend / Full Stack Junior**, colaboraciones y proyectos de desarrollo web.
+
+Si estás construyendo algo interesante, podemos conversar por [LinkedIn](https://www.linkedin.com/in/ezexgonzalez/) o [email](mailto:ezexgonzalez@outlook.com).
 
 <p align="center">
   <sub>OBSERVAR. CUESTIONAR. ENTENDER. CONSTRUIR.</sub>
